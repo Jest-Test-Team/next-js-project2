@@ -26,7 +26,7 @@
     "wrangler": "^4.59.1"
   },
   "overrides": {
-    "tar": "^8.1.6",
+    "tar": "^8.2.1",
     "undici": "^7.30.1",
     "brace-expansion": "^2.1.7",
     "js-yaml": "^4.3.2",
